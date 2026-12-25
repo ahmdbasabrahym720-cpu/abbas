@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "vaults": {
+      "$vaultId": {
+        ".read": true,
+        ".write": true
+      }
+    }
+  }
+}
